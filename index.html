@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syed Uddin — Senior Full-Stack &amp; Applied AI Systems Engineer</title>
+  <meta name="description" content="Senior Full-Stack &amp; Applied AI Systems Engineer building air-gapped RAG platforms, zero-trust on-premise AI governance gateways, 72 FPS standalone VR optimization pipelines, and bilingual multi-tenant SaaS architectures." />
+  <meta name="author" content="Syed Uddin" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://kashifmoin.github.io/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kashifmoin.github.io/" />
+  <meta property="og:title" content="Syed Uddin — Senior Full-Stack &amp; Applied AI Systems Engineer" />
+  <meta property="og:description" content="Production systems architecture across air-gapped RAG, on-premise AI governance, real-time VR performance telemetry, and bilingual CAFM SaaS." />
+
+  <!-- Structured Data (Person + SoftwareSourceCode) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Syed Uddin",
+    "jobTitle": "Senior Full-Stack & Applied AI Systems Engineer",
+    "url": "https://kashifmoin.github.io/",
+    "sameAs": [
+      "https://github.com/kashifmoin"
+    ],
+    "knowsAbout": [
+      "Air-Gapped RAG Architectures",
+      "On-Premise AI Governance",
+      "TypeScript",
+      "Node.js",
+      "Python",
+      "FastAPI",
+      "PHP",
+      "Laravel",
+      "PostgreSQL pgvector",
+      "Unity VR Optimization",
+      "Technical SEO & GEO"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --bg-elevated: #111827;
+      --bg-card: #131c2e;
+      --bg-card-hover: #172238;
+      --border: #1f2d45;
+      --border-strong: #2d4263;
+      --text: #e6edf7;
+      --text-muted: #94a3b8;
+      --text-soft: #cbd5e1;
+      --accent: #38bdf8;
+      --accent-2: #34d399;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --green-soft: rgba(52, 211, 153, 0.12);
+      --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Inter, Arial, sans-serif;
+      --radius: 12px;
+      --max-w: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 420px at 82% -10%, rgba(56, 189, 248, 0.09), transparent 70%),
+        radial-gradient(700px 380px at 12% 18%, rgba(52, 211, 153, 0.06), transparent 65%),
+        var(--bg);
+      color: var(--text);
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--accent);
+      color: #04101c;
+      padding: 0.6rem 1rem;
+      font-weight: 700;
+      z-index: 100;
+    }
+    .skip-link:focus { left: 1rem; top: 1rem; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Header / Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 15, 23, 0.86);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      min-height: 64px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      color: var(--text);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .brand:hover { text-decoration: none; }
+
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #06131f;
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      font-size: 0.92rem;
+    }
+
+    nav a { color: var(--text-soft); font-weight: 500; }
+    nav a:hover { color: var(--accent); text-decoration: none; }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0 3.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--accent-2);
+      background: var(--green-soft);
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1.25rem;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-2);
+      box-shadow: 0 0 8px var(--accent-2);
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(2.1rem, 4.4vw, 3.25rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+    }
+
+    .hero-role {
+      font-size: clamp(1.08rem, 2vw, 1.35rem);
+      color: var(--accent);
+      font-weight: 600;
+      margin: 0 0 1.25rem;
+    }
+
+    .hero-summary {
+      max-width: 74ch;
+      color: var(--text-soft);
+      font-size: 1.04rem;
+      margin: 0 0 2rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.72rem 1.15rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      border: 1px solid var(--border-strong);
+      transition: transform 120ms ease, background 120ms ease, border-color 120ms ease;
+    }
+    .btn:hover { text-decoration: none; transform: translateY(-1px); }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #05131f;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover { background: #7dd3fc; border-color: #7dd3fc; }
+
+    .btn-secondary {
+      background: var(--bg-card);
+      color: var(--text);
+    }
+    .btn-secondary:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent);
+    }
+
+    /* Metric strip */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .metric-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.15rem;
+    }
+
+    .metric-value {
+      font-family: var(--mono);
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.2;
+      margin-bottom: 0.25rem;
+    }
+
+    .metric-label {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    /* Sections */
+    section {
+      padding: 3.75rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      margin: 0.35rem 0 0;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+      max-width: 68ch;
+    }
+
+    /* Filter chips */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .filter-btn {
+      background: var(--bg-card);
+      color: var(--text-soft);
+      border: 1px solid var(--border);
+      padding: 0.42rem 0.8rem;
+      border-radius: 999px;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: background 120ms ease, color 120ms ease, border-color 120ms ease;
+    }
+    .filter-btn:hover { border-color: var(--accent); color: var(--text); }
+    .filter-btn[aria-pressed="true"] {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Case Study Cards */
+    .case-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .case-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      transition: border-color 150ms ease, background 150ms ease;
+    }
+    .case-card:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+    }
+    .case-card[hidden] { display: none; }
+
+    .case-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .case-index {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.25rem;
+    }
+
+    .case-card h3 {
+      margin: 0;
+      font-size: 1.32rem;
+      letter-spacing: -0.015em;
+    }
+
+    .case-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .repo-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      padding: 0.38rem 0.72rem;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .repo-pill:hover { background: rgba(56, 189, 248, 0.2); text-decoration: none; }
+
+    .nda-pill {
+      display: inline-flex;
+      align-items: center;
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      padding: 0.38rem 0.72rem;
+      border-radius: 8px;
+      background: rgba(148, 163, 184, 0.1);
+      border: 1px solid var(--border-strong);
+      color: var(--text-soft);
+    }
+
+    .case-lead {
+      color: var(--text-soft);
+      margin: 0 0 1.25rem;
+      font-size: 0.98rem;
+    }
+
+    .case-columns {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .case-block {
+      background: rgba(11, 15, 23, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+    }
+
+    .case-block h4 {
+      margin: 0 0 0.55rem;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent-2);
+    }
+
+    .case-block ul {
+      margin: 0;
+      padding-left: 1.15rem;
+      color: var(--text-soft);
+      font-size: 0.91rem;
+    }
+    .case-block li { margin-bottom: 0.38rem; }
+    .case-block li:last-child { margin-bottom: 0; }
+    .case-block strong { color: var(--text); }
+
+    .kpi-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1rem;
+    }
+
+    .kpi {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      background: var(--green-soft);
+      color: #a7f3d0;
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      padding: 0.3rem 0.65rem;
+      border-radius: 6px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .tag {
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      background: rgba(15, 23, 42, 0.8);
+      border: 1px solid var(--border);
+      padding: 0.22rem 0.58rem;
+      border-radius: 6px;
+    }
+
+    /* Capabilities Grid */
+    .cap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+
+    .cap-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+    }
+
+    .cap-card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.03rem;
+      color: var(--text);
+    }
+
+    .cap-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact */
+    .contact-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 1.75rem;
+      align-items: center;
+    }
+
+    .contact-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.7rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.65rem 0.9rem;
+      background: rgba(11, 15, 23, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.92rem;
+    }
+
+    .contact-label {
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+
+    .contact-val {
+      font-family: var(--mono);
+      font-size: 0.86rem;
+      color: var(--text);
+      text-align: right;
+      word-break: break-all;
+    }
+
+    footer {
+      padding: 2rem 0 3rem;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    @media (max-width: 900px) {
+      .metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .case-columns { grid-template-columns: 1fr; }
+      .cap-grid { grid-template-columns: 1fr; }
+      .contact-panel { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      .nav-bar { flex-direction: column; padding: 0.75rem 0; align-items: flex-start; }
+      nav ul { flex-wrap: wrap; gap: 0.85rem; }
+      .metrics-grid { grid-template-columns: 1fr; }
+      .case-card { padding: 1.25rem; }
+      .contact-item { flex-direction: column; gap: 0.2rem; }
+      .contact-val { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <div class="container nav-bar">
+      <a class="brand" href="#top" aria-label="Syed Uddin Home">
+        <span class="brand-mark" aria-hidden="true">SU</span>
+        <span>Syed Uddin</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#case-studies">Case Studies</a></li>
+          <li><a href="#capabilities">Capabilities</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://github.com/kashifmoin" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Open to Senior / Staff Full-Stack &amp; Applied AI Systems Roles (EU / UK / Remote Global)</span>
+        </div>
+
+        <h1>Syed Uddin</h1>
+        <p class="hero-role">Senior Full-Stack &amp; Applied AI Systems Engineer</p>
+        <p class="hero-summary">
+          I architect and ship production-hardened software across the full stack: air-gapped bilingual RAG platforms,
+          zero-trust on-premise AI governance gateways, high-frame-rate standalone VR optimization pipelines, and
+          multi-tenant SaaS systems engineered for measurable latency, security, and search visibility.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#case-studies">Explore 4 Engineering Case Studies</a>
+          <a class="btn btn-secondary" href="https://github.com/kashifmoin" target="_blank" rel="noopener noreferrer">GitHub Repositories</a>
+          <a class="btn btn-secondary" href="#contact">Direct Contact</a>
+        </div>
+
+        <div class="metrics-grid" aria-label="Verified Engineering Outcomes">
+          <div class="metric-card">
+            <div class="metric-value">1,374 req/s</div>
+            <div class="metric-label">On-prem AI gateway throughput (p50 0.64 ms, SHA-256 audited)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">72/72 FPS</div>
+            <div class="metric-label">Standalone VR locked frame rate (41.9 ms &rarr; 8.22 ms, 0 drops)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">+1.43 GB</div>
+            <div class="metric-label">Standalone headset RAM reclaimed via profiling &amp; asset budgets</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">0 Leaks</div>
+            <div class="metric-label">Air-gapped RBAC RAG pre-filtering + automated CI security gates</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section id="case-studies">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Selected Engineering Case Studies</h2>
+            <p class="section-sub">
+              Four deep, NDA-sanitized production architectures with verifiable open-source reference implementations,
+              automated test suites, and measured performance telemetry.
+            </p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter case studies">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All (4)</button>
+            <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">Applied AI &amp; Security</button>
+            <button class="filter-btn" type="button" data-filter="xr" aria-pressed="false">VR &amp; Performance</button>
+            <button class="filter-btn" type="button" data-filter="saas" aria-pressed="false">SaaS &amp; SEO/GEO</button>
+          </div>
+        </div>
+
+        <div class="case-grid">
+          <!-- Case Study 1 -->
+          <article class="case-card" data-category="ai">
+            <div class="case-top">
+              <div>
+                <div class="case-index">Case Study 01 &middot; Applied AI / Air-Gapped RAG</div>
+                <h3>Sovereign Air-Gapped Legal &amp; Policy RAG Platform</h3>
+              </div>
+              <div class="case-links">
+                <a class="repo-pill" href="https://github.com/kashifmoin/sovereign-doc-rag" target="_blank" rel="noopener noreferrer">
+                  github.com/kashifmoin/sovereign-doc-rag &rarr;
+                </a>
+              </div>
+            </div>
+
+            <p class="case-lead">
+              Clean-room, CPU-only, bilingual (English LTR &amp; Arabic RTL) retrieval-augmented generation reference stack
+              engineered for regulated legal and compliance workloads where zero bytes may leave the private network.
+            </p>
+
+            <div class="kpi-strip">
+              <span class="kpi">6 Isolated Docker Services</span>
+              <span class="kpi">1.01 ms/page Preprocessing</span>
+              <span class="kpi">p50 11.93 ms Hybrid Rank</span>
+              <span class="kpi">18/18 PHPUnit + 15/15 Py Unit Pass</span>
+            </div>
+
+            <div class="case-columns">
+              <div class="case-block">
+                <h4>Architecture &amp; Security Design</h4>
+                <ul>
+                  <li><strong>Dual-Network Air Gap:</strong> Only <code>nginx</code> attaches to the edge network; PostgreSQL 16 (<code>pgvector</code>), FastAPI OCR parser, Laravel queue workers, and Ollama run strictly on <code>internal: true</code> with zero internet egress.</li>
+                  <li><strong>Pre-Scored RBAC Clearance:</strong> 4-tier clearance levels (<code>general</code> &rarr; <code>confidential</code>) are denormalized onto chunks and filtered inside SQL <code>WHERE</code> clauses <em>before</em> HNSW vector ranking so restricted chunks never enter prompt context.</li>
+                  <li><strong>Cross-Language Bilingual Parity:</strong> Matched Python &amp; PHP normalizers handle NFKC presentation forms, diacritics/tatweel stripping, Alef/Ta-Marbuta folding, and Eastern Arabic digit normalization (<code>Article 14</code> &harr; <code>المادة ١٤</code>).</li>
+                </ul>
+              </div>
+              <div class="case-block">
+                <h4>Delivery &amp; Verification</h4>
+                <ul>
+                  <li><strong>Perceived-Latency Streaming:</strong> Server-Sent Events (SSE) with <code>X-Accel-Buffering: no</code> emit matched source citations in milliseconds while CPU-hosted local LLMs stream tokens live.</li>
+                  <li><strong>Hardened Service Boundary:</strong> Constant-time <code>hmac.compare_digest</code> service key auth, <code>%PDF-</code> magic-byte validation, dynamic download watermarking, and non-root read-only containers.</li>
+                  <li><strong>Automated CI Verification:</strong> PHPUnit 11 (61 assertions), Python unit tests, Compose validation, CPU micro-benchmarks, and strict zero-secret leak scanning.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">PHP 8.4 / Laravel 13</span>
+              <span class="tag">Python 3.12 / FastAPI</span>
+              <span class="tag">PostgreSQL 16 + pgvector</span>
+              <span class="tag">Ollama (bge-m3 / qwen2.5)</span>
+              <span class="tag">SSE Streaming</span>
+              <span class="tag">Docker Air-Gap</span>
+            </div>
+          </article>
+
+          <!-- Case Study 2 -->
+          <article class="case-card" data-category="ai">
+            <div class="case-top">
+              <div>
+                <div class="case-index">Case Study 02 &middot; AI Governance &amp; Zero-Trust Backend</div>
+                <h3>On-Premise AI Governance Gateway</h3>
+              </div>
+              <div class="case-links">
+                <a class="repo-pill" href="https://github.com/kashifmoin/onprem-ai-governance-gateway" target="_blank" rel="noopener noreferrer">
+                  github.com/kashifmoin/onprem-ai-governance-gateway &rarr;
+                </a>
+              </div>
+            </div>
+
+            <p class="case-lead">
+              Modular TypeScript control plane that sits in front of private LLM inference clusters to enforce zero-trust
+              authentication, strict RBAC policy lifecycle management, pre-inference DLP/injection guardrails, and
+              cryptographically verifiable audit logging.
+            </p>
+
+            <div class="kpi-strip">
+              <span class="kpi">1,374 req/s Local Benchmark</span>
+              <span class="kpi">p50 0.644 ms &middot; p99 3.008 ms</span>
+              <span class="kpi">16/16 Vitest Suites Pass</span>
+              <span class="kpi">0 npm Audit Vulnerabilities</span>
+            </div>
+
+            <div class="case-columns">
+              <div class="case-block">
+                <h4>Security &amp; Cryptographic Controls</h4>
+                <ul>
+                  <li><strong>Zero Unauthenticated Writes:</strong> All 11 protected endpoints (policy CRUD, user provisioning, inference, logout, audit verification) require signed HS256 Bearer JWTs verified via <code>crypto.timingSafeEqual</code> plus <code>jti</code> revocation lookup.</li>
+                  <li><strong>Hardened Password Auth:</strong> Per-user 16-byte CSPRNG salt + <code>crypto.scryptSync</code> (<code>N=16384, r=8, p=1</code>) with constant-time dummy verification on unknown emails to neutralize user-enumeration timing attacks.</li>
+                  <li><strong>Pre-Inference DLP &amp; Injection Guard:</strong> Blocks non-allowlisted models, role mismatches, token-budget overflows, PII/API-key leakage, and instruction-override jailbreaks before reaching the model.</li>
+                </ul>
+              </div>
+              <div class="case-block">
+                <h4>Persistence &amp; Auditability</h4>
+                <ul>
+                  <li><strong>Dual-Store Contract:</strong> Unified <code>GovernanceStore</code> interface verified against both <code>InMemoryStore</code> and WAL-mode <code>SqliteStore</code> (built-in <code>node:sqlite</code>, zero C++ native build risk).</li>
+                  <li><strong>Tamper-Evident Audit Chain:</strong> Every allow/deny/error decision is canonicalized and SHA-256 hash-chained (<code>prevHash &rarr; eventHash</code>) with on-demand integrity verification via <code>GET /api/v1/audit/verify</code>.</li>
+                  <li><strong>Minimal Supply Chain:</strong> Single runtime dependency (<code>zod</code>), fail-closed environment validation, per-IP &amp; per-actor rate limiting, and GitHub Actions Node 22/24 CI matrix.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">TypeScript (Strict ESM)</span>
+              <span class="tag">Node.js Built-in HTTP &amp; Crypto</span>
+              <span class="tag">SQLite WAL (node:sqlite)</span>
+              <span class="tag">Zod Schema Validation</span>
+              <span class="tag">Vitest Integration Suite</span>
+              <span class="tag">OWASP API / LLM Controls</span>
+            </div>
+          </article>
+
+          <!-- Case Study 3 -->
+          <article class="case-card" data-category="xr">
+            <div class="case-top">
+              <div>
+                <div class="case-index">Case Study 03 &middot; Real-Time 3D / Standalone VR Systems</div>
+                <h3>Meta Quest 2 VR Telemetry, Profiling &amp; Automated QA Pipeline</h3>
+              </div>
+              <div class="case-links">
+                <span class="nda-pill">NDA Enterprise Delivery &middot; Verified On-Device Telemetry</span>
+              </div>
+            </div>
+
+            <p class="case-lead">
+              End-to-end performance engineering and automated verification overhaul for complex multi-scenario enterprise
+              emergency-response VR simulations running natively on constrained standalone Meta Quest 2 Android/ARM hardware.
+            </p>
+
+            <div class="kpi-strip">
+              <span class="kpi">20&ndash;26 FPS &rarr; 72/72 FPS Locked</span>
+              <span class="kpi">41.9 ms &rarr; 8.22 ms Frame Time (5.1&times;)</span>
+              <span class="kpi">0 Dropped Frames</span>
+              <span class="kpi">+1.43 GB RAM Freed</span>
+              <span class="kpi">35/35 Automated QA Pass</span>
+            </div>
+
+            <div class="case-columns">
+              <div class="case-block">
+                <h4>Bottleneck Diagnosis &amp; Optimization</h4>
+                <ul>
+                  <li><strong>Frame-Time Engineering:</strong> Reduced GPU/CPU frame time from <strong>41.9 ms</strong> (20&ndash;26 FPS motion-sickness zone) down to <strong>8.22 ms</strong>, locking native <strong>72/72 FPS</strong> with <strong>0 dropped frames</strong> across sustained headset sessions.</li>
+                  <li><strong>Memory Footprint Recovery:</strong> Reclaimed <strong>+1.43 GB RAM</strong> on-device by auditing texture compression (ASTC), eliminating redundant runtime allocations, baking static lighting/occlusion, and enforcing strict LOD/draw-call budgets.</li>
+                  <li><strong>Thermal &amp; Comfort Stability:</strong> Balanced fixed foveated rendering, single-pass instanced stereo, and shader variant stripping to prevent thermal throttling during multi-user training rotations.</li>
+                </ul>
+              </div>
+              <div class="case-block">
+                <h4>Automated QA &amp; Device Telemetry</h4>
+                <ul>
+                  <li><strong>35/35 Automated QA Gate:</strong> Engineered repeatable scene validation, interaction regression checks, and headset-camera visual verification before every APK release.</li>
+                  <li><strong>Live ADB Telemetry Capture:</strong> Automated on-device profiling scripts collecting frame pacing, PSS memory pressure, GC spikes, and crash-free <code>logcat</code> verification directly from connected headsets.</li>
+                  <li><strong>Zero-Regression Handoff:</strong> Turned manual multi-hour headset playtesting into a deterministic, auditable pre-deployment checklist.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">Unity / C#</span>
+              <span class="tag">Meta Quest 2 (Android ARM64)</span>
+              <span class="tag">URP / Single-Pass Stereo</span>
+              <span class="tag">GPU &amp; Memory Profiling</span>
+              <span class="tag">ADB Telemetry Automation</span>
+              <span class="tag">Automated VR QA</span>
+            </div>
+          </article>
+
+          <!-- Case Study 4 -->
+          <article class="case-card" data-category="saas">
+            <div class="case-top">
+              <div>
+                <div class="case-index">Case Study 04 &middot; Multi-Tenant SaaS &amp; Growth Engineering</div>
+                <h3>KEY FM Bilingual CAFM SaaS + Automated Technical SEO / GEO</h3>
+              </div>
+              <div class="case-links">
+                <span class="nda-pill">Production SaaS Platform &middot; Bilingual EN / AR</span>
+              </div>
+            </div>
+
+            <p class="case-lead">
+              Full-stack architecture and growth engineering for KEY FM, a bilingual (English LTR &amp; Arabic RTL)
+              Computer-Aided Facility Management (CAFM) SaaS platform unified with an automated Technical SEO and
+              Generative Engine Optimization (GEO) publishing pipeline.
+            </p>
+
+            <div class="kpi-strip">
+              <span class="kpi">Bilingual LTR + RTL Parity</span>
+              <span class="kpi">Multi-Tenant RBAC &amp; SLA Workflows</span>
+              <span class="kpi">Automated JSON-LD + Hreflang</span>
+              <span class="kpi">Core Web Vitals Tuned</span>
+            </div>
+
+            <div class="case-columns">
+              <div class="case-block">
+                <h4>Bilingual CAFM SaaS Core</h4>
+                <ul>
+                  <li><strong>Operational Workflows:</strong> Built preventive maintenance scheduling, asset registry hierarchies, work-order dispatch, SLA escalation timers, and role-scoped tenant/technician portals.</li>
+                  <li><strong>True EN/AR RTL Architecture:</strong> Unified logical CSS layouts, localized date/number formatting, and synchronized bilingual data models without duplicating templates or business logic.</li>
+                  <li><strong>Clean Tenant Isolation:</strong> Scoped queries, audit trails, and modular REST APIs designed for predictable multi-organization onboarding.</li>
+                </ul>
+              </div>
+              <div class="case-block">
+                <h4>Automated Technical SEO &amp; GEO Engine</h4>
+                <ul>
+                  <li><strong>Structured Data Automation:</strong> Programmatic <code>SoftwareApplication</code>, <code>FAQPage</code>, <code>BreadcrumbList</code>, and <code>Organization</code> JSON-LD generation tuned for both classic search crawlers and AI answer engines (GEO).</li>
+                  <li><strong>Crawl &amp; Index Hygiene:</strong> Automated canonical validation, bidirectional <code>hreflang</code> XML sitemaps, clean URL slugs, and zero-orphan internal linking audits.</li>
+                  <li><strong>Core Web Vitals Engineering:</strong> Asset compression, critical-path CSS, font preloading, and LCP/CLS regressions caught automatically in pre-release checks.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">Full-Stack Web SaaS</span>
+              <span class="tag">Multi-Tenant RBAC</span>
+              <span class="tag">Bilingual EN / AR RTL</span>
+              <span class="tag">Technical SEO &amp; GEO</span>
+              <span class="tag">Schema.org JSON-LD</span>
+              <span class="tag">Core Web Vitals</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities -->
+    <section id="capabilities">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Core Engineering Capabilities</h2>
+            <p class="section-sub">
+              End-to-end ownership from system design and cryptographic threat modeling to runtime profiling and CI/CD release gates.
+            </p>
+          </div>
+        </div>
+
+        <div class="cap-grid">
+          <div class="cap-card">
+            <h3>Applied AI &amp; Sovereign RAG</h3>
+            <p>
+              Air-gapped LLM deployment (Ollama, vLLM), PostgreSQL + pgvector hybrid search, RBAC-safe retrieval
+              pre-filtering, bilingual OCR ingestion, SSE streaming, and deterministic evaluation harnesses.
+            </p>
+          </div>
+          <div class="cap-card">
+            <h3>Full-Stack &amp; API Security</h3>
+            <p>
+              TypeScript/Node.js, Python/FastAPI, and PHP/Laravel backend systems hardened with scrypt auth, signed JWT
+              revocation, Zod schema boundaries, rate limiting, and tamper-evident audit trails.
+            </p>
+          </div>
+          <div class="cap-card">
+            <h3>Performance, XR &amp; Technical SEO</h3>
+            <p>
+              Frame-time &amp; memory optimization on constrained standalone VR headsets (72 FPS / zero drops), Core Web
+              Vitals engineering, and automated Schema.org / GEO search pipelines.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" style="border-bottom: none;">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <h2>Let&rsquo;s Build Resilient Systems</h2>
+            <p class="section-sub" style="margin-bottom: 1.25rem;">
+              Available for Senior / Staff Full-Stack Engineer, Applied AI Systems Engineer, and Technical Architecture
+              engagements across Europe, the UK, North America, and distributed remote teams.
+            </p>
+            <div class="cta-row" style="margin-bottom: 0;">
+              <a class="btn btn-primary" href="tel:+34643756463">Call EU / UK</a>
+              <a class="btn btn-secondary" href="https://github.com/kashifmoin" target="_blank" rel="noopener noreferrer">View GitHub</a>
+            </div>
+          </div>
+
+          <ul class="contact-list" aria-label="Direct Contact Details">
+            <li class="contact-item">
+              <span class="contact-label">EU / UK</span>
+              <a class="contact-val" href="tel:+34643756463">+34 643 756 463</a>
+            </li>
+            <li class="contact-item">
+              <span class="contact-label">Global / US</span>
+              <a class="contact-val" href="tel:+19515198094">+1 (951) 519-8094</a>
+            </li>
+            <li class="contact-item">
+              <span class="contact-label">GitHub</span>
+              <a class="contact-val" href="https://github.com/kashifmoin" target="_blank" rel="noopener noreferrer">github.com/kashifmoin</a>
+            </li>
+            <li class="contact-item">
+              <span class="contact-label">Timezone</span>
+              <span class="contact-val">GMT+4 (Full EU/UK &amp; US East Overlap)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Syed Uddin. Static zero-dependency build hosted on GitHub Pages.</span>
+      <span>Built for accessibility, fast LCP, and verifiable engineering proof.</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll(".filter-btn");
+      const cards = document.querySelectorAll(".case-card");
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const selected = btn.getAttribute("data-filter");
+          buttons.forEach(function (b) {
+            b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+          });
+          cards.forEach(function (card) {
+            const cat = card.getAttribute("data-category");
+            card.hidden = selected !== "all" && cat !== selected;
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
